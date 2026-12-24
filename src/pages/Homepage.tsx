@@ -1,5 +1,6 @@
 import "./- Homepage.css";
 import { useState } from "react";
+import { Link } from "react-router-dom";
 
 function homepage() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -27,9 +28,15 @@ function homepage() {
     className={`homepage-nav ${menuOpen ? "nav-open" : ""}`}
     aria-label="Main navigation"
   >
-    <a href="#home" onClick={() => setMenuOpen(false)}>
+    
+
+    <Link
+      to="/dashboard"
+      onClick={() => setMenuOpen(false)}
+    >
       Job Tracker
-    </a>
+    </Link>
+
     <a href="#resources" onClick={() => setMenuOpen(false)}>
       Resources
     </a>
