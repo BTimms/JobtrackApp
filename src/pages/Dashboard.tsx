@@ -1,6 +1,6 @@
-
 import { useState } from "react";
 import "./Dashboard.css";
+import { Link } from "react-router-dom";
 
 type Application = {
   id: number;
@@ -37,6 +37,7 @@ function Dashboard() {
       <aside className="sidebar">
         <h2>JobTrack</h2>
         <nav>
+          <Link to="/">Back to Homepage</Link>
           <p>Dashboard</p>
           <p>Applications</p>
           <p>Analytics</p>
